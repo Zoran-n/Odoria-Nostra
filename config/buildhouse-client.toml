@@ -1,0 +1,29 @@
+
+[buildhouse]
+	#menu.comment.blocks_per_second
+	#Range: 1 ~ 5
+	blocksPerSecond = 2
+	#menu.comment.ground_blocks_per_second
+	#Range: 1 ~ 5
+	groundBlocksPerSecond = 2
+	#menu.comment.entities_per_second
+	#Range: 1 ~ 5
+	entitiesPerSecond = 2
+	#menu.comment.shuffle_generation_blocks
+	shuffleGenerationBlocks = false
+	#menu.comment.ground_generation_active
+	groundGenerationActive = true
+	#menu.comment.ground_generation_type
+	#Range: 1 ~ 6
+	groundGenerationType = 1
+	#menu.comment.capsule_dimension_restricted
+	capsuleDimensionRestricted = true
+	#menu.comment.platinum_armor_active
+	platinumArmorActive = true
+	#menu.comment.platinum_tools_active
+	platinumToolsActive = true
+	#menu.comment.capsules_3D
+	capsules3D = true
+	#menu.comment.platinum_full_armor_effects
+	platinumFullArmorEffects = true
+

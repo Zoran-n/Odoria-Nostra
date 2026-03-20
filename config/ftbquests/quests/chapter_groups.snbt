@@ -1,0 +1,10 @@
+{
+	chapter_groups: [
+		{ id: "53C66EE2D2B0D68B", title: "Chapitre 1" }
+		{ id: "1D70EF867020E042", title: "Chapitre 2" }
+		{ id: "7E3F5A095BFA8293", title: "Chapitre 3" }
+		{ id: "6E99023F6882D872", title: "Chapitre 4" }
+		{ id: "7E489499FBFECCF8", title: "Chapitre 5" }
+		{ id: "75ABF03D7143E52A", title: "Extra" }
+	]
+}

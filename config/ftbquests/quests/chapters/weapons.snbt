@@ -1,0 +1,448 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "weapons"
+	group: "75ABF03D7143E52A"
+	id: "1B20D6D3D1E559FE"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "40F27ED13A819015"
+			tasks: [{
+				id: "7A9017A4F8BADFBE"
+				item: {
+					Count: 1
+					id: "minecraft:wooden_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -8.5d
+			y: -3.5d
+		}
+		{
+			id: "059095CDCDB0CDBE"
+			tasks: [{
+				id: "5EAC845F44F367C0"
+				item: {
+					Count: 1
+					id: "minecraft:stone_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -9.5d
+			y: -3.5d
+		}
+		{
+			id: "00C59861FD3361EB"
+			tasks: [{
+				id: "43FA84AE63DBBB3C"
+				item: {
+					Count: 1
+					id: "minecraft:iron_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -9.0d
+			y: -2.5d
+		}
+		{
+			id: "242AEFB49644FD3E"
+			tasks: [{
+				id: "6208A6A56898A7AA"
+				item: {
+					Count: 1
+					id: "minecraft:golden_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -8.0d
+			y: -2.5d
+		}
+		{
+			id: "59A8B60104B00C08"
+			tasks: [{
+				id: "181FBB86DCD94602"
+				item: {
+					Count: 1
+					id: "minecraft:diamond_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -7.5d
+			y: -3.5d
+		}
+		{
+			id: "580DE0A88458C900"
+			tasks: [{
+				id: "0505F1D9F29B29DA"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -8.5d
+			y: -4.5d
+		}
+		{
+			id: "07F8963CEAB2A815"
+			tasks: [{
+				id: "58F174CAE5C402B8"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:inferium_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: -3.5d
+		}
+		{
+			id: "60D79B2026698136"
+			tasks: [{
+				id: "3264225F0B704A37"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:prudentium_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -2.5d
+			y: -3.5d
+		}
+		{
+			id: "695AB88001C1079B"
+			tasks: [{
+				id: "60F40975EA6D950F"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:tertium_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			id: "6214A00FE706915B"
+			tasks: [{
+				id: "5DA6D1AFD3CB8890"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:imperium_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			id: "20FE3870BDAAAE86"
+			tasks: [{
+				id: "53403191FF0FC49C"
+				item: "mysticalagriculture:supremium_sword"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			id: "6488992849092ED8"
+			tasks: [{
+				id: "25491FBD3B6AFEFD"
+				item: "mysticalagriculture:awakened_supremium_sword"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.5d
+		}
+		{
+			id: "0418130C40AA337F"
+			tasks: [{
+				id: "21550405A883BC94"
+				item: {
+					Count: 1
+					id: "aquaculture:neptunium_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.5d
+		}
+		{
+			id: "061F56F517942E2B"
+			tasks: [{
+				id: "654A6ACA3A06E4BB"
+				item: {
+					Count: 1
+					id: "blue_skies:bluebright_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: -0.5d
+		}
+		{
+			id: "34605B0B14D86C33"
+			tasks: [{
+				id: "1F710BCD7283FC7E"
+				item: {
+					Count: 1
+					id: "blue_skies:starlit_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.5d
+		}
+		{
+			id: "20B2B0B3079410D0"
+			tasks: [{
+				id: "004AEBF50AF9CC2B"
+				item: {
+					Count: 1
+					id: "blue_skies:frostbright_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -5.5d
+			y: 1.5d
+		}
+		{
+			id: "1C74662419BDD669"
+			tasks: [{
+				id: "4B135CEDC581BE48"
+				item: {
+					Count: 1
+					id: "blue_skies:lunar_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			id: "4A6B7F487409504E"
+			tasks: [{
+				id: "01C4E0CF275D3A36"
+				item: {
+					Count: 1
+					id: "blue_skies:dusk_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			id: "482C0CCF1CCA7782"
+			tasks: [{
+				id: "23A7E77AE2604ACD"
+				item: {
+					Count: 1
+					id: "blue_skies:maple_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			id: "51884F308E309EAD"
+			tasks: [{
+				id: "16B088DF248DE889"
+				item: {
+					Count: 1
+					id: "blue_skies:comet_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -5.5d
+			y: -0.5d
+		}
+		{
+			id: "64D813F8A0E59B0B"
+			tasks: [{
+				id: "061E86837A9E49E6"
+				item: {
+					Count: 1
+					id: "blue_skies:turquoise_stone_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.5d
+		}
+		{
+			id: "71D8E7474F7F38F5"
+			tasks: [{
+				id: "51DEC658A07EAAE3"
+				item: {
+					Count: 1
+					id: "blue_skies:lunar_stone_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.5d
+			y: -0.5d
+		}
+		{
+			id: "7C41333B2D4E07CB"
+			tasks: [{
+				id: "11F33EFCFBC1A731"
+				item: {
+					Count: 1
+					id: "blue_skies:pyrope_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -7.0d
+			y: 0.5d
+		}
+		{
+			id: "46C0908AD4B7CBC6"
+			tasks: [{
+				id: "3F445DD99B3A8048"
+				item: {
+					Count: 1
+					id: "blue_skies:aquite_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.5d
+			y: 1.5d
+		}
+		{
+			id: "2AED9DB46B24FDB8"
+			tasks: [{
+				id: "14F4C4F342AF1D6A"
+				item: {
+					Count: 1
+					id: "blue_skies:diopside_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			id: "3C5306A550590261"
+			tasks: [{
+				id: "3C60FE5812AAD76A"
+				item: {
+					Count: 1
+					id: "blue_skies:charoite_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			id: "17856DE6B6087D64"
+			tasks: [{
+				id: "026752D0C96E00A8"
+				item: {
+					Count: 1
+					id: "blue_skies:horizonite_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			id: "3E91D748815865B5"
+			tasks: [{
+				id: "2BBD3AB1DEAE5813"
+				item: {
+					Count: 1
+					id: "blue_skies:different_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -5.5d
+			y: -1.5d
+		}
+	]
+	title: "Weapons"
+}

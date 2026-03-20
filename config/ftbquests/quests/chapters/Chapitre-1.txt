@@ -1,0 +1,174 @@
+{
+  "id": "chapter_origines",
+  "title": "Chapitre 1 : Les Origines",
+  "icon": "minecraft:book",
+  "default": true,
+  "group": "main",
+  "description": "Découvre le système de combat de Mine and Slash et commence ton aventure.",
+  "quests": [
+    {
+      "id": "quest_livre_anciens",
+      "title": "Le Livre des Anciens",
+      "icon": "minecraft:enchanted_book",
+      "type": "task",
+      "tasks": [
+        {
+          "id": "task_read_intro",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "reward_guide",
+          "type": "item",
+          "item": "mine_and_slash:guidebook"
+        }
+      ]
+    },
+    {
+      "id": "quest_reveil_potentiel",
+      "title": "Réveille ton potentiel",
+      "icon": "minecraft:experience_bottle",
+      "type": "task",
+      "tasks": [
+        {
+          "id": "task_open_gui",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "reward_potion",
+          "type": "item",
+          "item": "minecraft:potion",
+          "nbt": "{Potion:\"minecraft:healing\"}"
+        }
+      ],
+      "dependencies": ["quest_livre_anciens"]
+    },
+    {
+      "id": "quest_premiers_ennemis",
+      "title": "Les Premiers Ennemis",
+      "icon": "minecraft:iron_sword",
+      "type": "task",
+      "tasks": [
+        {
+          "id": "task_kill_zombies",
+          "type": "kill",
+          "entity": "minecraft:zombie",
+          "value": 3
+        }
+      ],
+      "rewards": [
+        {
+          "id": "reward_common_weapon",
+          "type": "item",
+          "item": "mine_and_slash:random_weapon"
+        }
+      ],
+      "dependencies": ["quest_reveil_potentiel"]
+    },
+    {
+      "id": "quest_armes_reliques",
+      "title": "Armes et Reliques",
+      "icon": "minecraft:iron_chestplate",
+      "type": "task",
+      "tasks": [
+        {
+          "id": "task_equip_item",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "reward_armor",
+          "type": "item",
+          "item": "mine_and_slash:random_armor_uncommon"
+        }
+      ],
+      "dependencies": ["quest_premiers_ennemis"]
+    },
+    {
+      "id": "quest_forger_chemin",
+      "title": "Forger ton chemin",
+      "icon": "minecraft:anvil",
+      "type": "task",
+      "tasks": [
+        {
+          "id": "task_spend_stats",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "reward_orb",
+          "type": "item",
+          "item": "mine_and_slash:orb_of_transmutation"
+        }
+      ],
+      "dependencies": ["quest_armes_reliques"]
+    },
+    {
+      "id": "quest_grandir_experience",
+      "title": "Grandir par l'expérience",
+      "icon": "minecraft:experience_bottle",
+      "type": "task",
+      "tasks": [
+        {
+          "id": "task_reach_lvl2",
+          "type": "stat",
+          "stat": "mine_and_slash:level",
+          "value": 2
+        }
+      ],
+      "rewards": [
+        {
+          "id": "reward_reset_stats",
+          "type": "item",
+          "item": "mine_and_slash:reset_stats_potion"
+        }
+      ],
+      "dependencies": ["quest_forger_chemin"]
+    },
+    {
+      "id": "quest_arts_perdus",
+      "title": "Les Arts Perdus",
+      "icon": "minecraft:ender_eye",
+      "type": "task",
+      "tasks": [
+        {
+          "id": "task_talent_point",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "reward_gem",
+          "type": "item",
+          "item": "mine_and_slash:gem"
+        }
+      ],
+      "dependencies": ["quest_grandir_experience"]
+    },
+    {
+      "id": "quest_initiation_fin",
+      "title": "L’Initiation est terminée",
+      "icon": "minecraft:nether_star",
+      "type": "task",
+      "tasks": [
+        {
+          "id": "task_read_end",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "reward_loot_chest",
+          "type": "item",
+          "item": "mine_and_slash:loot_chest_rare"
+        }
+      ],
+      "dependencies": ["quest_arts_perdus"]
+    }
+  ]
+}

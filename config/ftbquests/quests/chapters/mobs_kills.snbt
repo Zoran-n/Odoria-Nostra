@@ -1,0 +1,272 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mobs_kills"
+	group: "75ABF03D7143E52A"
+	id: "5C65F09A91A1A9EE"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7A3A512E3DEF96D5"
+			rewards: [{
+				command: "/mine_and_slash give gear @p sword 1 epic 1"
+				elevate_perms: true
+				icon: {
+					Count: 1
+					id: "minecraft:iron_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "4051A08FF38CB59E"
+				type: "command"
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				icon: "minecraft:zombie_head"
+				id: "771C670599108E54"
+				title: "the first one"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"771C670599108E54"
+				"7A3A512E3DEF96D5"
+			]
+			id: "09C709988A5E91D7"
+			rewards: [{
+				command: "/mine_and_slash points cheat_give @p TALENTS 10"
+				elevate_perms: true
+				icon: "create:experience_nugget"
+				id: "6C8D06E40AE67E7D"
+				type: "command"
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				icon: "minecraft:zombie_head"
+				id: "7A591BC2570401D0"
+				type: "kill"
+				value: 25L
+			}]
+			x: -5.0d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"09C709988A5E91D7"
+				"7A591BC2570401D0"
+			]
+			id: "77A0F8BD89D249DB"
+			rewards: [
+				{
+					command: "/mine_and_slash give gear @p plate_helmet 15 legendary 1"
+					elevate_perms: true
+					icon: {
+						Count: 1
+						id: "minecraft:diamond_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "6CA36437DEE1859C"
+					type: "command"
+				}
+				{
+					command: "/mine_and_slash give gear @p plate_chest 15 legendary 1"
+					elevate_perms: true
+					icon: {
+						Count: 1
+						id: "minecraft:diamond_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "17B1C331E5F9C9B9"
+					type: "command"
+				}
+				{
+					command: "/mine_and_slash give gear @p plate_pants 15 legendary 1"
+					elevate_perms: true
+					icon: {
+						Count: 1
+						id: "minecraft:diamond_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "08655DB1068DFEC3"
+					type: "command"
+				}
+				{
+					command: "/mine_and_slash give gear @p plate_boots 15 legendary 1"
+					elevate_perms: true
+					icon: {
+						Count: 1
+						id: "minecraft:diamond_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "188A0C0F509AF159"
+					type: "command"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				icon: "minecraft:zombie_head"
+				id: "59DDE78A13EE3E3D"
+				type: "kill"
+				value: 50L
+			}]
+			x: -5.0d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"77A0F8BD89D249DB"
+				"59DDE78A13EE3E3D"
+			]
+			id: "0746D387FB259F4B"
+			rewards: [{
+				command: "/mine_and_slash give gear @p sword 20 unique 1"
+				elevate_perms: true
+				icon: {
+					Count: 1
+					id: "minecraft:diamond_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "08032862FFA17F8D"
+				type: "command"
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				icon: "minecraft:zombie_head"
+				id: "00C16BBEC6EE126E"
+				type: "kill"
+				value: 100L
+			}]
+			x: -5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"7A3A512E3DEF96D5"
+				"771C670599108E54"
+			]
+			id: "6CC32F9613137B4C"
+			tasks: [{
+				entity: "minecraft:skeleton"
+				icon: "minecraft:skeleton_skull"
+				id: "0AC6D69DFC5AC653"
+				type: "kill"
+				value: 10L
+			}]
+			x: -3.0d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"6CC32F9613137B4C"
+				"0AC6D69DFC5AC653"
+			]
+			id: "389774262A59E818"
+			tasks: [{
+				entity: "minecraft:skeleton"
+				icon: "minecraft:skeleton_skull"
+				id: "785B10C3A0369A86"
+				type: "kill"
+				value: 25L
+			}]
+			x: -3.0d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"389774262A59E818"
+				"785B10C3A0369A86"
+			]
+			id: "5A8EC36DEECDFFA3"
+			tasks: [{
+				entity: "minecraft:skeleton"
+				icon: "minecraft:skeleton_skull"
+				id: "3094E80F24F5ACFE"
+				type: "kill"
+				value: 50L
+			}]
+			x: -3.0d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"3094E80F24F5ACFE"
+				"5A8EC36DEECDFFA3"
+			]
+			id: "2792B00FCAE9ECDB"
+			tasks: [{
+				entity: "minecraft:skeleton"
+				icon: "minecraft:skeleton_skull"
+				id: "59F1E0497483222D"
+				type: "kill"
+				value: 100L
+			}]
+			x: -3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"7A3A512E3DEF96D5"
+				"771C670599108E54"
+			]
+			id: "0569CCDF8B3701EA"
+			tasks: [{
+				entity: "minecraft:creeper"
+				icon: "minecraft:creeper_head"
+				id: "1389DB4300F56360"
+				type: "kill"
+				value: 10L
+			}]
+			x: -2.0d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"0569CCDF8B3701EA"
+				"1389DB4300F56360"
+			]
+			id: "54F6588909C3AF99"
+			tasks: [{
+				entity: "minecraft:creeper"
+				icon: "minecraft:creeper_head"
+				id: "2ED796D52778814F"
+				type: "kill"
+				value: 20L
+			}]
+			x: 0.0d
+			y: -12.0d
+		}
+		{
+			dependencies: [
+				"54F6588909C3AF99"
+				"2ED796D52778814F"
+			]
+			id: "2A2D99E7EC46EBF2"
+			tasks: [{
+				entity: "minecraft:creeper"
+				icon: "minecraft:creeper_head"
+				id: "712CC37B3747755C"
+				type: "kill"
+				value: 30L
+			}]
+			x: 2.0d
+			y: -12.0d
+		}
+	]
+	title: "Mobs Kills"
+}

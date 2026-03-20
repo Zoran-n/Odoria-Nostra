@@ -1,0 +1,462 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aarmor"
+	group: "75ABF03D7143E52A"
+	icon: {
+		Count: 1
+		id: "minecraft:netherite_chestplate"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "5AF5D8229D3DEA2D"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2AA66FC1210B7C05"
+			rewards: [{
+				id: "53CD014E7F32CC70"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "1A65BE030C694FCF"
+				item: {
+					Count: 1
+					id: "minecraft:iron_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -7.5d
+			y: -5.5d
+		}
+		{
+			id: "2A61C2B144151A7D"
+			rewards: [{
+				id: "1B9768210080F0C0"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "21BF0505733D2492"
+				item: {
+					Count: 1
+					id: "minecraft:golden_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.5d
+			y: -5.5d
+		}
+		{
+			id: "26BBF7556DC5D477"
+			rewards: [{
+				id: "2BD1A62563CAE9B6"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "5BDDFDC3DB802F1E"
+				item: {
+					Count: 1
+					id: "minecraft:diamond_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -5.5d
+			y: -5.5d
+		}
+		{
+			id: "791C60EB24F17FAE"
+			rewards: [{
+				command: "/mine_and_slash give exp @p 10000"
+				icon: "create:experience_nugget"
+				id: "083F5B04A4648770"
+				type: "command"
+			}]
+			tasks: [{
+				id: "08094F8F96A9D34B"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -7.0d
+			y: -4.5d
+		}
+		{
+			id: "7DD0F4704B480BF4"
+			rewards: [{
+				command: "/mine_and_slash give aura @p random 20 random 1"
+				icon: "mmorpg:skill_gems/aura/int"
+				id: "3CB0A395427A25C6"
+				type: "command"
+			}]
+			tasks: [{
+				id: "2FFD0ED5F1DB4016"
+				item: {
+					Count: 1
+					id: "minecraft:chainmail_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.5d
+		}
+		{
+			id: "3CEEB64AE10E6689"
+			rewards: [{
+				id: "303F9FDB88BCA84A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "7F629133707F1694"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:inferium_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: -5.5d
+		}
+		{
+			id: "7A96438FAD81FA26"
+			rewards: [{
+				id: "4BE5251DA8C275E1"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "132524AE740F517F"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:prudentium_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.5d
+		}
+		{
+			id: "391609B4DB12E03B"
+			rewards: [{
+				id: "72516556F19F8D3B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "57234F980AD39C2A"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:tertium_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			id: "5100266B47DF2E2B"
+			rewards: [{
+				id: "62967F57F5F676B1"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "589743BD73A377EB"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:imperium_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			id: "4C56D195F6F62237"
+			rewards: [{
+				id: "7EA9598BD7E7F1CE"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "1B5500D441C8C5B2"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:supremium_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			id: "3E8188CB91792557"
+			rewards: [{
+				id: "341E3C92EF62196B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "14CC7348EB09AAB0"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:awakened_supremium_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			id: "5C36B267D9960DD7"
+			rewards: [{
+				id: "54284EB0E752D9C2"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "066F2442D5FB8362"
+				item: {
+					Count: 1
+					id: "aquaculture:neptunium_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.0d
+		}
+		{
+			id: "1DFD6FD4502317EA"
+			rewards: [{
+				id: "2DBDA99AFE6BCB9D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "7A1E62D86320756D"
+				item: {
+					Count: 1
+					id: "blue_skies:pyrope_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -5.5d
+			y: -2.0d
+		}
+		{
+			id: "77B55CF16DC85C86"
+			rewards: [{
+				id: "6F90DE60D75FEC5C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "6880D090C0A3D1CF"
+				item: {
+					Count: 1
+					id: "blue_skies:aquite_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			id: "4FC74FDFB1CF82B0"
+			rewards: [{
+				id: "06DD5DB206B5E95D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "458DDF0684C50694"
+				item: {
+					Count: 1
+					id: "blue_skies:diopside_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			id: "059DAB28B926DABE"
+			rewards: [{
+				id: "0FA544B3BDDDB1D4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "59D0A05E49B247DB"
+				item: {
+					Count: 1
+					id: "blue_skies:charoite_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			id: "6B8CC7F867B85381"
+			rewards: [{
+				id: "33BCCB1C2D71EC0A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "67AC0EF22A23A69D"
+				item: {
+					Count: 1
+					id: "blue_skies:horizonite_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			id: "3653838711C6B41C"
+			rewards: [{
+				id: "59E1E34D2201B2D7"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "13670822B3F26F46"
+				item: {
+					Count: 1
+					id: "create:cardboard_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			id: "562FEDA2233E5BBC"
+			rewards: [{
+				id: "034E9F3FDFE13708"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "21FC13A4B3DBD5D5"
+				item: {
+					Count: 1
+					id: "create_sa:brass_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			id: "5CD5B71F2FCD22BF"
+			rewards: [{
+				id: "587B3FEE9D6FB0F9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "449B9C65B94DCCEB"
+				item: {
+					Count: 1
+					id: "create_sa:zinc_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			id: "72070842290C442B"
+			rewards: [{
+				id: "2ADE4231D16E515B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "32506894917E66D0"
+				item: {
+					Count: 1
+					id: "create_sa:copper_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+	]
+	title: "armor"
+}
